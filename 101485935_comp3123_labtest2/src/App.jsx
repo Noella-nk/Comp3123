@@ -1,6 +1,7 @@
-import { useEffect, useState } from "react";
-import { from } from "rxjs";
-import { catchError, map, switchMap } from "rxjs/operators";
+import React from "react";
+import { useEffect, useState } from "react"
+import { from } from "rxjs"
+import { catchError, map, switchMap } from "rxjs/operators"
 
 const weatherCodes = {
   0: ["Clear sky", "01d"],

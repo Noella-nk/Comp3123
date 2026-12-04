@@ -35,4 +35,24 @@ npm run build
 npm run preview
 ```
 
-No API key or environment variables are required.
+## Screenshots
+
+### Main Weather Dashboard
+![Weather Dashboard](screenshots/dashboard.png)
+
+### City Search
+![City Search](screenshots/city-search.png)
+
+### Postman Geocoding API
+![Geocoding API](screenshots/postman-geocoding.png)
+
+### Postman Weather API
+![Weather API](screenshots/postman-weather.png)
+
+## Notes and Assumptions
+
+- Open-Meteo is used instead of OpenWeatherMap.
+- No API key is required.
+- Temperature is displayed in Celsius.
+- Wind speed is displayed in km/h.
+- Weather information depends on API availability.
